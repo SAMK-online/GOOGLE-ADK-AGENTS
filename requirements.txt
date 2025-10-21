@@ -1,0 +1,33 @@
+# Google ADK Agents - Python Dependencies
+
+# Core Google ADK Framework
+google-adk>=1.0.0
+
+# Financial Data
+yfinance>=0.2.66
+
+# Web Scraping and HTTP
+requests>=2.32.5
+beautifulsoup4>=4.14.2
+
+# Data Processing
+pandas>=2.3.3
+numpy>=2.3.4
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Type Hints and Development
+typing-extensions>=4.15.0
+
+# Async Support
+websockets>=15.0.1
+
+# Database (if needed)
+peewee>=3.18.2
+
+# Development Dependencies (optional)
+pytest>=7.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+black>=23.0.0
